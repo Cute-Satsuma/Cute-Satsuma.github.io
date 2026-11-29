@@ -1,0 +1,42 @@
+{
+  "slug": "shadowmix",
+  "published": true,
+  "sort": 5,
+  "category": "tool",
+  "name": {
+    "zh": "Shadowmix",
+    "en": "Shadowmix"
+  },
+  "tagline": {
+    "zh": "保留订阅分流，只优化兜底线路。",
+    "en": "Keep your routing rules and improve the fallback route."
+  },
+  "description": {
+    "zh": "Shadowmix 是一款独立的 Android 代理客户端。开启智能选路后，仅对订阅兜底规则命中的公网目标比较直连与代理，保存本机测速结果，并在后续连接中采用测得更快的线路。应用不提供代理节点或订阅服务。",
+    "en": "Shadowmix is a standalone Android proxy client. Smart routing compares direct and proxy routes only for public destinations matched by the subscription fallback. Results stay on the device and inform subsequent connections. Proxy servers and subscriptions are not included."
+  },
+  "highlights": {
+    "zh": [
+      "订阅白名单、拦截和分流规则优先",
+      "支持 HTTPS 域名与公网 TCP 地址",
+      "按网络和代理线路缓存学习结果",
+      "Android 8.0 及以上，支持 ARM64 和 ARMv7"
+    ],
+    "en": [
+      "Subscription allowlists, blocks and routing rules take precedence",
+      "Supports HTTPS domains and public TCP destinations",
+      "Stores learning results by network and proxy",
+      "Android 8.0 or later, for ARM64 and ARMv7"
+    ]
+  },
+  "iconUrl": "/products/shadowmi/icon.png",
+  "screenshots": [],
+  "githubUrl": "https://github.com/Cute-Satsuma/shadowmix-releases",
+  "platforms": [
+    {
+      "platform": "android",
+      "version": "1.0.0",
+      "downloadUrl": "https://github.com/Cute-Satsuma/shadowmix-releases/releases/latest/download/shadowmix-android.apk"
+    }
+  ]
+}
