@@ -202,8 +202,8 @@ export function PlatformCtas({
                 </div>
               ) : (
                 <T
-                  zh={copy.noBuildYet.zh}
-                  en={copy.noBuildYet.en}
+                  zh={release.availabilityNote?.zh ?? copy.noBuildYet.zh}
+                  en={release.availabilityNote?.en ?? copy.noBuildYet.en}
                   as="small"
                   className="text-muted"
                 />

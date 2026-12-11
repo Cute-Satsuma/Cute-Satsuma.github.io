@@ -23,6 +23,7 @@ export type PlatformRelease = {
   webUrl?: string;
   downloadUrl?: string;
   notarized?: boolean;
+  availabilityNote?: Localized;
 };
 
 export type Product = {

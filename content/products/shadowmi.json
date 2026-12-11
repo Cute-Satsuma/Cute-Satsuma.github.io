@@ -8,27 +8,29 @@
     "en": "shadowmi"
   },
   "tagline": {
-    "zh": "在 Android 和 Mac 上管理代理连接。",
-    "en": "Manage proxy connections on Android and Mac."
+    "zh": "在 Mac、Android、Windows 和 iOS 上管理代理连接。",
+    "en": "Manage proxy connections on Mac, Android, Windows and iOS."
   },
   "description": {
-    "zh": "面向 Android 和 macOS 的代理客户端，支持订阅导入、节点选择和实时流量。提供规则、全局、直连三种模式及详细说明，通过系统 VPN 建立连接。应用不提供代理节点或订阅服务。",
-    "en": "A proxy client for Android and macOS with subscription import, proxy selection and live traffic. Choose Rule, Global or Direct mode with clear explanations, and connect through the system VPN service. Proxy servers and subscriptions are not included."
+    "zh": "基于 Mihomo 的多平台代理客户端，支持订阅导入、节点选择、规则 / 全局 / 直连模式、域名与 IP 线路记录、自动备用线路和限时远程诊断。Mac、Android 和 Windows 提供安装包；iOS 通过 TestFlight 内部测试。应用不提供代理节点或订阅服务。",
+    "en": "A Mihomo-based proxy client with subscription import, proxy selection, Rule / Global / Direct modes, domain and IP route history, automatic fallback and time-limited remote diagnostics. Installers are available for Mac, Android and Windows; iOS is in internal TestFlight testing. Proxy servers and subscriptions are not included."
   },
   "highlights": {
     "zh": [
-      "规则、全局、直连模式",
-      "实时流量与节点选择",
-      "Apple Silicon 与 Intel 通用安装包",
-      "已通过 Apple 公证；首次连接需允许网络扩展与 VPN 配置",
-      "Android 8.0 及以上，支持 ARM64 和 ARMv7"
+      "规则、全局、直连模式与节点选择",
+      "按域名 / IP 查看线路与自动切换备用线路",
+      "Mac 通用安装包已通过 Apple 公证",
+      "Android 8.0 及以上，支持 ARM64 和 ARMv7",
+      "Windows 10 / 11 x64，支持 TUN 与系统代理",
+      "iOS 通过 TestFlight 内部测试，仅限已邀请测试者"
     ],
     "en": [
-      "Rule, Global and Direct modes",
-      "Live traffic and proxy selection",
-      "Universal installer for Apple Silicon and Intel",
-      "Apple notarized; allow the network extension and VPN configuration on first connection",
-      "Android 8.0 or later, for ARM64 and ARMv7"
+      "Rule, Global and Direct modes with proxy selection",
+      "Domain / IP route history and automatic fallback",
+      "Apple-notarized universal Mac installer",
+      "Android 8.0 or later, for ARM64 and ARMv7",
+      "Windows 10 / 11 x64 with TUN and system proxy",
+      "iOS internal TestFlight testing for invited testers"
     ]
   },
   "iconUrl": "/products/shadowmi/icon.png",
@@ -37,14 +39,27 @@
   "platforms": [
     {
       "platform": "macos",
-      "version": "1.0.34",
+      "version": "1.0.42",
       "notarized": true,
       "downloadUrl": "https://github.com/Cute-Satsuma/shadowmi-releases/releases/latest/download/shadowmi-macos.dmg"
     },
     {
       "platform": "android",
-      "version": "1.0.34",
+      "version": "1.0.42",
       "downloadUrl": "https://github.com/Cute-Satsuma/shadowmi-releases/releases/latest/download/shadowmi-android.apk"
+    },
+    {
+      "platform": "windows",
+      "version": "1.0.42",
+      "downloadUrl": "https://github.com/Cute-Satsuma/shadowmi-releases/releases/latest/download/shadowmi-windows.exe"
+    },
+    {
+      "platform": "ios",
+      "version": "1.0.42",
+      "availabilityNote": {
+        "zh": "TestFlight 内部测试，仅限已邀请测试者。",
+        "en": "Internal TestFlight testing for invited testers only."
+      }
     }
   ]
 }
