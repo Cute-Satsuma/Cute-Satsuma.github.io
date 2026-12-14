@@ -39,18 +39,18 @@
   "platforms": [
     {
       "platform": "macos",
-      "version": "1.0.44",
+      "version": "1.0.45",
       "notarized": true,
       "downloadUrl": "https://github.com/Cute-Satsuma/shadowmi-releases/releases/latest/download/shadowmi-macos.dmg"
     },
     {
       "platform": "android",
-      "version": "1.0.44",
+      "version": "1.0.45",
       "downloadUrl": "https://github.com/Cute-Satsuma/shadowmi-releases/releases/latest/download/shadowmi-android.apk"
     },
     {
       "platform": "windows",
-      "version": "1.0.44",
+      "version": "1.0.45",
       "downloadUrl": "https://github.com/Cute-Satsuma/shadowmi-releases/releases/latest/download/shadowmi-windows.exe"
     },
     {
