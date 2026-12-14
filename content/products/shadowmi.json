@@ -39,23 +39,23 @@
   "platforms": [
     {
       "platform": "macos",
-      "version": "1.0.42",
+      "version": "1.0.44",
       "notarized": true,
       "downloadUrl": "https://github.com/Cute-Satsuma/shadowmi-releases/releases/latest/download/shadowmi-macos.dmg"
     },
     {
       "platform": "android",
-      "version": "1.0.43",
+      "version": "1.0.44",
       "downloadUrl": "https://github.com/Cute-Satsuma/shadowmi-releases/releases/latest/download/shadowmi-android.apk"
     },
     {
       "platform": "windows",
-      "version": "1.0.42",
+      "version": "1.0.44",
       "downloadUrl": "https://github.com/Cute-Satsuma/shadowmi-releases/releases/latest/download/shadowmi-windows.exe"
     },
     {
       "platform": "ios",
-      "version": "1.0.42",
+      "version": "1.0.44",
       "availabilityNote": {
         "zh": "TestFlight 内部测试，仅限已邀请测试者。",
         "en": "Internal TestFlight testing for invited testers only."
